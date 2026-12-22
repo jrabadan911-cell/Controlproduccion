@@ -1,0 +1,15 @@
+{
+  "id": ".",
+  "name": "Control de productividad",
+  "short_name": "Mis puntos",
+  "description": "Registro diario de instalaciones, puntos y variable extra.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f9",
+  "theme_color": "#123b5d",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

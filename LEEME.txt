@@ -1,0 +1,13 @@
+CONTROL DE PRODUCTIVIDAD - PWA
+
+Contenido:
+- index.html: aplicación.
+- manifest.json: identidad e instalación PWA.
+- sw.js: caché para funcionamiento sin conexión.
+- icons/: iconos de aplicación.
+
+IMPORTANTE: para instalarla como PWA real, publica el contenido de esta carpeta en un alojamiento HTTPS (por ejemplo GitHub Pages, Netlify o Vercel). Abrir index.html directamente desde el móvil permite probar la app, pero no activa la instalación PWA ni el service worker.
+
+En Android, abre la dirección HTTPS en Chrome y elige «Instalar aplicación» o «Añadir a pantalla de inicio».
+
+Los datos se guardan localmente en el navegador/dispositivo. Usa «Descargar copia» para exportarlos y «Restaurar copia» para importarlos en otro móvil. Las copias no se sincronizan automáticamente entre dispositivos.
